@@ -1,0 +1,14 @@
+D:\pycode\MyGames\MyGames\bin\Debug\net8.0\MyGames.exe
+D:\pycode\MyGames\MyGames\bin\Debug\net8.0\MyGames.deps.json
+D:\pycode\MyGames\MyGames\bin\Debug\net8.0\MyGames.runtimeconfig.json
+D:\pycode\MyGames\MyGames\bin\Debug\net8.0\MyGames.dll
+D:\pycode\MyGames\MyGames\bin\Debug\net8.0\MyGames.pdb
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\MyGames.GeneratedMSBuildEditorConfig.editorconfig
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\MyGames.AssemblyInfoInputs.cache
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\MyGames.AssemblyInfo.cs
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\MyGames.csproj.CoreCompileInputs.cache
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\MyGames.dll
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\refint\MyGames.dll
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\MyGames.pdb
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\MyGames.genruntimeconfig.cache
+D:\pycode\MyGames\MyGames\obj\Debug\net8.0\ref\MyGames.dll
